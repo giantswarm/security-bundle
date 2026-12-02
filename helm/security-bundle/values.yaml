@@ -117,13 +117,13 @@ apps:
   kyvernoCrds:
     appName: kyverno-crds
     chartName: kyverno-crds
-    catalog: giantswarm-test
+    catalog: giantswarm
     enabled: true
     namespace: kyverno
     createNamespace: true
     # used by renovate
     # repo: giantswarm/kyverno-crds
-    version: 1.19.3-rfa2e14a4t20261202072854h588cc74
+    version: 1.19.2
   kyvernoPolicyOperator:
     appName: kyverno-policy-operator
     chartName: kyverno-policy-operator
