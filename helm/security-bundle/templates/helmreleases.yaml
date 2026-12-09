@@ -7,6 +7,7 @@ kind: OCIRepository
 metadata:
   labels:
     {{- include "labels.common" $ | nindent 4 }}
+    bundle.giantswarm.io/member-chart: {{ .chartName }}
   name: {{ $appName }}
   namespace: {{ $.Release.Namespace }}
 spec:
@@ -31,9 +32,15 @@ spec:
   chartRef:
     kind: OCIRepository
     name: {{ $appName }}
-  {{- if .dependsOn }}
+  {{- $dependsOn := list }}
+  {{- range $dependency, $enabled := .dependsOn }}
+  {{- if $enabled }}
+  {{- $dependsOn = append $dependsOn $dependency }}
+  {{- end }}
+  {{- end }}
+  {{- if $dependsOn }}
   dependsOn:
-  {{- range $_, $dependency := .dependsOn }}
+  {{- range $dependency := $dependsOn }}
   - name: {{ $.Values.clusterID }}-{{ $dependency }}
     namespace: {{ $.Release.Namespace }}
   {{- end }}

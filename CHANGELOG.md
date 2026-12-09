@@ -7,6 +7,45 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Update `kyverno-policies` (app) to v0.29.0.
+- Update `starboard-exporter` (app) to v1.3.5.
+
+## [2.6.0] - 2026-12-01
+
+### Added
+
+- Add the `bundle.giantswarm.io/member-chart` label with the chart name to each member `OCIRepository`, so a member can be found by label.
+
+### Changed
+
+- Update `kyverno` (app) to v0.26.3.
+- Update `policy-api` (app) to v0.1.19.
+- Update `falco` (app) to v0.15.0.
+- Update `kubescape` (app) to v0.3.0.
+- Update `starboard-exporter` (app) to v1.3.4.
+- Update `trivy` (app) to v0.18.2.
+- Update `trivy-operator` (app) to v0.16.0.
+- Raise the `kubescape` upgrade timeout from 15m to 30m. Its node-agent DaemonSet updates one node at a time, so upgrades on clusters with about 15 nodes or more ran past 15m. Flux then rolled back to kubescape 0.1.x, which can't read the storage data that 0.2.x had already migrated, and every later upgrade attempt failed.
+
+## [2.5.0] - 2026-11-10
+
+### Changed
+
+- *!Breaking change*: Turn `apps.<appName>.dependsOn` from a list into a map from dependency name to `true`/`false`, so that a provider can turn off a single dependency (for example `cilium` on clusters where the provider manages the CNI) instead of overriding the whole list.
+- Update `trivy` (app) to v0.18.1.
+- Update `falco` (app) to v0.14.1.
+- Update `policy-api` (app) to v0.1.0.
+- Update `kyverno-crds` (app) to v1.19.2.
+- Update `kyverno` (app) to v0.26.1.
+  - This release includes a new Kyverno minor version. Please refer to the upstream release notes for the latest changes:
+    - https://github.com/kyverno/kyverno/releases/tag/v1.19.0
+    - https://github.com/kyverno/kyverno/releases/tag/v1.19.1
+    - https://github.com/kyverno/kyverno/releases/tag/v1.19.2
+- Update `kyverno-policies` (app) to v0.28.19.
+- Update `starboard-exporter` (app) to v1.2.43.
+
 ### Fixed
 
 - The `helm.sh/chart` label is valid for long chart versions: the 63-character cut trims the whole trailing run of `-`, `.` and `_`.
@@ -16,11 +55,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Add e2e scenarios covering trivy-operator `VulnerabilityReport` creation, starboard-exporter metrics for that report, kyverno restricted PSS enforcement, and kyverno-policy-operator `PolicyException` translation.
-
-### Fixed
-
-- Give `kubescape` a 15m install and upgrade timeout. It does not finish installing within Flux's 5m default, so it failed with `context deadline exceeded` and then retried indefinitely.
-- Set `createNamespace` on every app in the bundle, so each one creates its target namespace instead of relying on another app to have created it first. Previously `kubescape` failed with `namespaces "kubescape" not found`, and the apps targeting `security-bundle` could only install after `kyverno-policy-operator` had created it.
 
 ### Changed
 
@@ -33,6 +67,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update `starboard-exporter` (app) to v1.2.15.
 - Update `trivy` (app) to v0.18.0.
 - Update `trivy-operator` (app) to v0.15.0.
+
+### Fixed
+
+- Give `kubescape` a 15m install and upgrade timeout. It does not finish installing within Flux's 5m default, so it failed with `context deadline exceeded` and then retried indefinitely.
+- Set `createNamespace` on every app in the bundle, so each one creates its target namespace instead of relying on another app to have created it first. Previously `kubescape` failed with `namespaces "kubescape" not found`, and the apps targeting `security-bundle` could only install after `kyverno-policy-operator` had created it.
 
 ### Removed
 
@@ -662,7 +701,9 @@ This release includes a Kyverno upstream update. Please refer to the following R
 
 - Initial release containing (Giant Swarm apps) Falco 0.3.1, Kyverno 0.9.1, Starboard 0.6.0, Starboard exporter 0.3.1, and Trivy 0.2.0.
 
-[Unreleased]: https://github.com/giantswarm/security-bundle/compare/v2.4.0...HEAD
+[Unreleased]: https://github.com/giantswarm/security-bundle/compare/v2.6.0...HEAD
+[2.6.0]: https://github.com/giantswarm/security-bundle/compare/v2.5.0...v2.6.0
+[2.5.0]: https://github.com/giantswarm/security-bundle/compare/v2.4.0...v2.5.0
 [2.4.0]: https://github.com/giantswarm/security-bundle/compare/v2.3.0...v2.4.0
 [2.3.0]: https://github.com/giantswarm/security-bundle/compare/v2.2.0...v2.3.0
 [2.2.0]: https://github.com/giantswarm/security-bundle/compare/v2.1.0...v2.2.0
