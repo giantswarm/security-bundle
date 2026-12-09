@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Update `kyverno-policies` (app) to v0.29.0.
+- Update `starboard-exporter` (app) to v1.3.5.
+
 ## [2.6.0] - 2026-12-01
 
 ### Added
