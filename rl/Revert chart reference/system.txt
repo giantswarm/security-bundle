@@ -1,0 +1,8 @@
+2026-12-02T07:39:17.7600000Z Requested labels: ubuntu-26.04
+2026-12-02T07:39:17.7600000Z Job defined at: giantswarm/security-bundle/.github/workflows/automated_chart_pr_closed.yaml@refs/heads/main
+2026-12-02T07:39:17.7600000Z Waiting for a runner to pick up this job...
+2026-12-02T07:39:17.7400000Z Evaluating revert_chart.if
+2026-12-02T07:39:17.7400000Z Evaluating: success()
+2026-12-02T07:39:17.7400000Z Result: true
+2026-12-02T07:39:18.0080000Z Job is about to start running on the hosted runner: GitHub Actions 1002385228
+2026-12-02T07:39:18.0080000Z Job is waiting for a hosted runner to come online.

@@ -1,0 +1,402 @@
+﻿2026-12-02T07:39:19.8014459Z Current runner version: '2.338.2'
+2026-12-02T07:39:19.8043718Z ##[group]Runner Image Provisioner
+2026-12-02T07:39:19.8045120Z Hosted Compute Agent
+2026-12-02T07:39:19.8046156Z Version: 20261111.635
+2026-12-02T07:39:19.8047179Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-02T07:39:19.8048247Z Build Date: 2026-11-11T01:49:01Z
+2026-12-02T07:39:19.8049418Z Worker ID: {c2e59398-5664-4d24-809c-5bf1fef0a564}
+2026-12-02T07:39:19.8050508Z Region: eastus
+2026-12-02T07:39:19.8051735Z Cloud: Azure
+2026-12-02T07:39:19.8052685Z ##[endgroup]
+2026-12-02T07:39:19.8054652Z ##[group]Operating System
+2026-12-02T07:39:19.8055626Z Ubuntu
+2026-12-02T07:39:19.8056495Z 26.04.1
+2026-12-02T07:39:19.8057392Z LTS
+2026-12-02T07:39:19.8058196Z ##[endgroup]
+2026-12-02T07:39:19.8059073Z ##[group]Runner Image
+2026-12-02T07:39:19.8060075Z Image: ubuntu-26.04
+2026-12-02T07:39:19.8061225Z Version: 20261122.9.1
+2026-12-02T07:39:19.8063025Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-02T07:39:19.8065026Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+2026-12-02T07:39:19.8066358Z ##[endgroup]
+2026-12-02T07:39:19.8070144Z ##[group]GITHUB_TOKEN Permissions
+2026-12-02T07:39:19.8073587Z Actions: write
+2026-12-02T07:39:19.8074759Z ArtifactMetadata: write
+2026-12-02T07:39:19.8075785Z Attestations: write
+2026-12-02T07:39:19.8076632Z Checks: write
+2026-12-02T07:39:19.8077578Z CodeQuality: write
+2026-12-02T07:39:19.8078454Z Contents: write
+2026-12-02T07:39:19.8079509Z CopilotRequests: write
+2026-12-02T07:39:19.8080502Z Deployments: write
+2026-12-02T07:39:19.8081864Z Discussions: write
+2026-12-02T07:39:19.8082727Z Drives: write
+2026-12-02T07:39:19.8083659Z Issues: write
+2026-12-02T07:39:19.8084689Z Metadata: read
+2026-12-02T07:39:19.8085512Z Models: read
+2026-12-02T07:39:19.8086406Z Packages: write
+2026-12-02T07:39:19.8087315Z Pages: write
+2026-12-02T07:39:19.8088133Z PullRequests: write
+2026-12-02T07:39:19.8089110Z RepositoryProjects: write
+2026-12-02T07:39:19.8090109Z SecurityEvents: write
+2026-12-02T07:39:19.8091335Z Statuses: write
+2026-12-02T07:39:19.8092378Z VulnerabilityAlerts: read
+2026-12-02T07:39:19.8093343Z ##[endgroup]
+2026-12-02T07:39:19.8096223Z Secret source: Actions
+2026-12-02T07:39:19.8097744Z Cache mode: write
+2026-12-02T07:39:19.8099838Z Prepare workflow directory
+2026-12-02T07:39:19.8471882Z Prepare all required actions
+2026-12-02T07:39:19.8524864Z Getting action download info
+2026-12-02T07:39:20.1097597Z Download action repository 'actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc' (SHA:f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc)
+2026-12-02T07:39:20.3183367Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-12-02T07:39:20.4689641Z Complete job name: Revert chart reference
+2026-12-02T07:39:20.5890919Z ##[group]Run actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc
+2026-12-02T07:39:20.5892409Z with:
+2026-12-02T07:39:20.5893198Z   client-id: ***
+2026-12-02T07:39:20.5905486Z   private-key: ***
+2026-12-02T07:39:20.5906195Z   skip-token-revoke: false
+2026-12-02T07:39:20.5906949Z   github-api-url: https://api.github.com
+2026-12-02T07:39:20.5908009Z ##[endgroup]
+2026-12-02T07:39:20.9032777Z Inputs 'owner' and 'repositories' are not set. Creating token for this repository (giantswarm/security-bundle).
+2026-12-02T07:39:21.3725080Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+2026-12-02T07:39:21.3727453Z with:
+2026-12-02T07:39:21.3741156Z   token: ***
+2026-12-02T07:39:21.3743809Z   persist-credentials: false
+2026-12-02T07:39:21.3747089Z   fetch-depth: 0
+2026-12-02T07:39:21.3750332Z   repository: giantswarm/security-bundle
+2026-12-02T07:39:21.3753031Z   ssh-strict: true
+2026-12-02T07:39:21.3754545Z   ssh-user: git
+2026-12-02T07:39:21.3756084Z   clean: true
+2026-12-02T07:39:21.3757927Z   sparse-checkout-cone-mode: true
+2026-12-02T07:39:21.3759705Z   fetch-tags: false
+2026-12-02T07:39:21.3762020Z   show-progress: true
+2026-12-02T07:39:21.3763579Z   lfs: false
+2026-12-02T07:39:21.3765031Z   submodules: false
+2026-12-02T07:39:21.3766568Z   set-safe-directory: true
+2026-12-02T07:39:21.3768256Z   allow-unsafe-pr-checkout: false
+2026-12-02T07:39:21.3769993Z ##[endgroup]
+2026-12-02T07:39:21.4876207Z Syncing repository: giantswarm/security-bundle
+2026-12-02T07:39:21.4880329Z ##[group]Getting Git version info
+2026-12-02T07:39:21.4883050Z Working directory is '/home/runner/work/security-bundle/security-bundle'
+2026-12-02T07:39:21.4886282Z [command]/usr/bin/git version
+2026-12-02T07:39:21.4892782Z git version 2.56.1
+2026-12-02T07:39:21.4918671Z ##[endgroup]
+2026-12-02T07:39:21.4929405Z Temporarily overriding HOME='/home/runner/work/_temp/7ec256dc-d2f9-4626-bd99-ff9527f59bc3' before making global git config changes
+2026-12-02T07:39:21.4935177Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-02T07:39:21.4938959Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/security-bundle/security-bundle
+2026-12-02T07:39:21.5016341Z Deleting the contents of '/home/runner/work/security-bundle/security-bundle'
+2026-12-02T07:39:21.5021606Z ##[group]Determining repository object format
+2026-12-02T07:39:21.5025385Z ##[endgroup]
+2026-12-02T07:39:21.5029213Z ##[group]Initializing the repository
+2026-12-02T07:39:21.5032000Z [command]/usr/bin/git init /home/runner/work/security-bundle/security-bundle
+2026-12-02T07:39:21.5170196Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-02T07:39:21.5173504Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-02T07:39:21.5176404Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-02T07:39:21.5179881Z hint: call:
+2026-12-02T07:39:21.5182176Z hint:
+2026-12-02T07:39:21.5185252Z hint: 	git config --global init.defaultBranch <name>
+2026-12-02T07:39:21.5188196Z hint:
+2026-12-02T07:39:21.5190046Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-02T07:39:21.5193438Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-02T07:39:21.5195956Z hint:
+2026-12-02T07:39:21.5197333Z hint: 	git branch -m <name>
+2026-12-02T07:39:21.5200155Z hint:
+2026-12-02T07:39:21.5203540Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-02T07:39:21.5207107Z Initialized empty Git repository in /home/runner/work/security-bundle/security-bundle/.git/
+2026-12-02T07:39:21.5217781Z [command]/usr/bin/git remote add origin https://github.com/giantswarm/security-bundle
+2026-12-02T07:39:21.5283575Z ##[endgroup]
+2026-12-02T07:39:21.5286900Z ##[group]Disabling automatic garbage collection
+2026-12-02T07:39:21.5315232Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-02T07:39:21.5332802Z ##[endgroup]
+2026-12-02T07:39:21.5335767Z ##[group]Setting up auth
+2026-12-02T07:39:21.5338463Z Removing SSH command configuration
+2026-12-02T07:39:21.5341076Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-02T07:39:21.5378968Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-02T07:39:21.5862752Z Removing HTTP extra header
+2026-12-02T07:39:21.5867953Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-02T07:39:21.5905852Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-02T07:39:21.6192672Z Removing includeIf entries pointing to credentials config files
+2026-12-02T07:39:21.6196364Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-02T07:39:21.6241519Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-02T07:39:21.6539187Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-a0fcdd8c-268e-44bb-bb85-84a13b688b4e.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-02T07:39:21.6585192Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/security-bundle/security-bundle/.git.path /home/runner/work/_temp/git-credentials-a0fcdd8c-268e-44bb-bb85-84a13b688b4e.config
+2026-12-02T07:39:21.6622830Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/security-bundle/security-bundle/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-a0fcdd8c-268e-44bb-bb85-84a13b688b4e.config
+2026-12-02T07:39:21.6663140Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-a0fcdd8c-268e-44bb-bb85-84a13b688b4e.config
+2026-12-02T07:39:21.6700004Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-a0fcdd8c-268e-44bb-bb85-84a13b688b4e.config
+2026-12-02T07:39:21.6735331Z ##[endgroup]
+2026-12-02T07:39:21.6737711Z ##[group]Fetching the repository
+2026-12-02T07:39:21.6742542Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules origin +refs/heads/*:refs/remotes/origin/* +refs/tags/*:refs/tags/*
+2026-12-02T07:39:22.0462309Z From https://github.com/giantswarm/security-bundle
+2026-12-02T07:39:22.0463418Z  * [new branch]      automated-chart-updates -> origin/automated-chart-updates
+2026-12-02T07:39:22.0464436Z  * [new branch]      kyverno-policies-vpol-enforce -> origin/kyverno-policies-vpol-enforce
+2026-12-02T07:39:22.0465418Z  * [new branch]      legacy                  -> origin/legacy
+2026-12-02T07:39:22.0466177Z  * [new branch]      main                    -> origin/main
+2026-12-02T07:39:22.0466975Z  * [new branch]      mermaid-docs            -> origin/mermaid-docs
+2026-12-02T07:39:22.0467846Z  * [new branch]      release-v2.3.x          -> origin/release-v2.3.x
+2026-12-02T07:39:22.0468698Z  * [new branch]      release-v2.4.x          -> origin/release-v2.4.x
+2026-12-02T07:39:22.0469628Z  * [new branch]      release-v2.5.x          -> origin/release-v2.5.x
+2026-12-02T07:39:22.0470553Z  * [new branch]      renovate/go-dependencies -> origin/renovate/go-dependencies
+2026-12-02T07:39:22.0471635Z  * [new tag]         v0.0.1                  -> v0.0.1
+2026-12-02T07:39:22.0472334Z  * [new tag]         v0.1.0                  -> v0.1.0
+2026-12-02T07:39:22.0473007Z  * [new tag]         v0.10.0                 -> v0.10.0
+2026-12-02T07:39:22.0473754Z  * [new tag]         v0.11.0                 -> v0.11.0
+2026-12-02T07:39:22.0474448Z  * [new tag]         v0.12.0                 -> v0.12.0
+2026-12-02T07:39:22.0475127Z  * [new tag]         v0.13.0                 -> v0.13.0
+2026-12-02T07:39:22.0476003Z  * [new tag]         v0.14.0                 -> v0.14.0
+2026-12-02T07:39:22.0476554Z  * [new tag]         v0.14.1                 -> v0.14.1
+2026-12-02T07:39:22.0477107Z  * [new tag]         v0.14.2                 -> v0.14.2
+2026-12-02T07:39:22.0477657Z  * [new tag]         v0.14.3                 -> v0.14.3
+2026-12-02T07:39:22.0478189Z  * [new tag]         v0.15.0                 -> v0.15.0
+2026-12-02T07:39:22.0478729Z  * [new tag]         v0.15.0-gs1             -> v0.15.0-gs1
+2026-12-02T07:39:22.0480075Z  * [new tag]         v0.15.0-gs2             -> v0.15.0-gs2
+2026-12-02T07:39:22.0481235Z  * [new tag]         v0.16.0                 -> v0.16.0
+2026-12-02T07:39:22.0482243Z  * [new tag]         v0.16.1                 -> v0.16.1
+2026-12-02T07:39:22.0483158Z  * [new tag]         v0.16.2                 -> v0.16.2
+2026-12-02T07:39:22.0484081Z  * [new tag]         v0.17.0                 -> v0.17.0
+2026-12-02T07:39:22.0485303Z  * [new tag]         v0.18.0                 -> v0.18.0
+2026-12-02T07:39:22.0486215Z  * [new tag]         v0.18.1                 -> v0.18.1
+2026-12-02T07:39:22.0487096Z  * [new tag]         v0.18.2                 -> v0.18.2
+2026-12-02T07:39:22.0488227Z  * [new tag]         v0.18.3                 -> v0.18.3
+2026-12-02T07:39:22.0489091Z  * [new tag]         v0.19.0                 -> v0.19.0
+2026-12-02T07:39:22.0489947Z  * [new tag]         v0.19.1                 -> v0.19.1
+2026-12-02T07:39:22.0491368Z  * [new tag]         v0.19.2                 -> v0.19.2
+2026-12-02T07:39:22.0492232Z  * [new tag]         v0.19.3                 -> v0.19.3
+2026-12-02T07:39:22.0492813Z  * [new tag]         v0.2.0                  -> v0.2.0
+2026-12-02T07:39:22.0493352Z  * [new tag]         v0.20.0                 -> v0.20.0
+2026-12-02T07:39:22.0493929Z  * [new tag]         v0.20.1                 -> v0.20.1
+2026-12-02T07:39:22.0494467Z  * [new tag]         v0.21.0                 -> v0.21.0
+2026-12-02T07:39:22.0494999Z  * [new tag]         v0.3.0                  -> v0.3.0
+2026-12-02T07:39:22.0495519Z  * [new tag]         v0.3.1                  -> v0.3.1
+2026-12-02T07:39:22.0496043Z  * [new tag]         v0.4.0                  -> v0.4.0
+2026-12-02T07:39:22.0496573Z  * [new tag]         v0.5.0                  -> v0.5.0
+2026-12-02T07:39:22.0497104Z  * [new tag]         v0.6.0                  -> v0.6.0
+2026-12-02T07:39:22.0497631Z  * [new tag]         v0.7.0                  -> v0.7.0
+2026-12-02T07:39:22.0498145Z  * [new tag]         v0.8.0                  -> v0.8.0
+2026-12-02T07:39:22.0498676Z  * [new tag]         v0.8.1                  -> v0.8.1
+2026-12-02T07:39:22.0499190Z  * [new tag]         v0.9.0                  -> v0.9.0
+2026-12-02T07:39:22.0499716Z  * [new tag]         v1.0.0                  -> v1.0.0
+2026-12-02T07:39:22.0500240Z  * [new tag]         v1.0.1                  -> v1.0.1
+2026-12-02T07:39:22.0501045Z  * [new tag]         v1.0.2                  -> v1.0.2
+2026-12-02T07:39:22.0502007Z  * [new tag]         v1.1.0                  -> v1.1.0
+2026-12-02T07:39:22.0502886Z  * [new tag]         v1.10.0                 -> v1.10.0
+2026-12-02T07:39:22.0503835Z  * [new tag]         v1.10.1                 -> v1.10.1
+2026-12-02T07:39:22.0504728Z  * [new tag]         v1.11.0                 -> v1.11.0
+2026-12-02T07:39:22.0505389Z  * [new tag]         v1.12.0                 -> v1.12.0
+2026-12-02T07:39:22.0505928Z  * [new tag]         v1.13.0                 -> v1.13.0
+2026-12-02T07:39:22.0506457Z  * [new tag]         v1.13.1                 -> v1.13.1
+2026-12-02T07:39:22.0507001Z  * [new tag]         v1.14.0                 -> v1.14.0
+2026-12-02T07:39:22.0507520Z  * [new tag]         v1.15.0                 -> v1.15.0
+2026-12-02T07:39:22.0508050Z  * [new tag]         v1.16.0                 -> v1.16.0
+2026-12-02T07:39:22.0508567Z  * [new tag]         v1.16.1                 -> v1.16.1
+2026-12-02T07:39:22.0509581Z  * [new tag]         v1.17.0                 -> v1.17.0
+2026-12-02T07:39:22.0510501Z  * [new tag]         v1.17.1                 -> v1.17.1
+2026-12-02T07:39:22.0511625Z  * [new tag]         v1.2.0                  -> v1.2.0
+2026-12-02T07:39:22.0512547Z  * [new tag]         v1.3.0                  -> v1.3.0
+2026-12-02T07:39:22.0513303Z  * [new tag]         v1.4.0                  -> v1.4.0
+2026-12-02T07:39:22.0514057Z  * [new tag]         v1.4.1                  -> v1.4.1
+2026-12-02T07:39:22.0514742Z  * [new tag]         v1.4.2                  -> v1.4.2
+2026-12-02T07:39:22.0515273Z  * [new tag]         v1.5.0                  -> v1.5.0
+2026-12-02T07:39:22.0516106Z  * [new tag]         v1.6.0                  -> v1.6.0
+2026-12-02T07:39:22.0516713Z  * [new tag]         v1.6.1                  -> v1.6.1
+2026-12-02T07:39:22.0517301Z  * [new tag]         v1.6.2                  -> v1.6.2
+2026-12-02T07:39:22.0517829Z  * [new tag]         v1.6.3                  -> v1.6.3
+2026-12-02T07:39:22.0518355Z  * [new tag]         v1.6.4                  -> v1.6.4
+2026-12-02T07:39:22.0518998Z  * [new tag]         v1.6.5                  -> v1.6.5
+2026-12-02T07:39:22.0519839Z  * [new tag]         v1.6.6                  -> v1.6.6
+2026-12-02T07:39:22.0520388Z  * [new tag]         v1.6.7                  -> v1.6.7
+2026-12-02T07:39:22.0521947Z  * [new tag]         v1.7.0                  -> v1.7.0
+2026-12-02T07:39:22.0522691Z  * [new tag]         v1.7.1                  -> v1.7.1
+2026-12-02T07:39:22.0523251Z  * [new tag]         v1.7.2                  -> v1.7.2
+2026-12-02T07:39:22.0523785Z  * [new tag]         v1.8.0                  -> v1.8.0
+2026-12-02T07:39:22.0524306Z  * [new tag]         v1.8.1                  -> v1.8.1
+2026-12-02T07:39:22.0524849Z  * [new tag]         v1.8.2                  -> v1.8.2
+2026-12-02T07:39:22.0525371Z  * [new tag]         v1.9.0                  -> v1.9.0
+2026-12-02T07:39:22.0525887Z  * [new tag]         v1.9.1                  -> v1.9.1
+2026-12-02T07:39:22.0526406Z  * [new tag]         v2.0.0                  -> v2.0.0
+2026-12-02T07:39:22.0526913Z  * [new tag]         v2.1.0                  -> v2.1.0
+2026-12-02T07:39:22.0527545Z  * [new tag]         v2.2.0                  -> v2.2.0
+2026-12-02T07:39:22.0528466Z  * [new tag]         v2.3.0                  -> v2.3.0
+2026-12-02T07:39:22.0529767Z  * [new tag]         v2.4.0                  -> v2.4.0
+2026-12-02T07:39:22.0531134Z  * [new tag]         v2.5.0                  -> v2.5.0
+2026-12-02T07:39:22.0531696Z  * [new tag]         v2.6.0                  -> v2.6.0
+2026-12-02T07:39:22.0532965Z [command]/usr/bin/git branch --list --remote origin/main
+2026-12-02T07:39:22.0533575Z   origin/main
+2026-12-02T07:39:22.0534522Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+2026-12-02T07:39:22.0550544Z ca3684a91aeb4e067af0ed5ee3d6d234d38cbbe8
+2026-12-02T07:39:22.0556134Z ##[endgroup]
+2026-12-02T07:39:22.0557039Z ##[group]Determining the checkout info
+2026-12-02T07:39:22.0558003Z ##[endgroup]
+2026-12-02T07:39:22.0563924Z [command]/usr/bin/git sparse-checkout disable
+2026-12-02T07:39:22.0631077Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-02T07:39:22.0670089Z ##[group]Checking out the ref
+2026-12-02T07:39:22.0673988Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-02T07:39:22.0788673Z Switched to a new branch 'main'
+2026-12-02T07:39:22.0798445Z branch 'main' set up to track 'origin/main'.
+2026-12-02T07:39:22.0807338Z ##[endgroup]
+2026-12-02T07:39:22.0863299Z [command]/usr/bin/git log -1 --format=%H
+2026-12-02T07:39:22.0897075Z ca3684a91aeb4e067af0ed5ee3d6d234d38cbbe8
+2026-12-02T07:39:22.0908351Z ##[group]Removing auth
+2026-12-02T07:39:22.0909097Z Removing SSH command configuration
+2026-12-02T07:39:22.0913140Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-02T07:39:22.0953834Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-02T07:39:22.1250522Z Removing HTTP extra header
+2026-12-02T07:39:22.1254981Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-02T07:39:22.1293946Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-02T07:39:22.1589994Z Removing includeIf entries pointing to credentials config files
+2026-12-02T07:39:22.1593294Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-02T07:39:22.1625402Z includeif.gitdir:/home/runner/work/security-bundle/security-bundle/.git.path
+2026-12-02T07:39:22.1626753Z includeif.gitdir:/home/runner/work/security-bundle/security-bundle/.git/worktrees/*.path
+2026-12-02T07:39:22.1628106Z includeif.gitdir:/github/workspace/.git.path
+2026-12-02T07:39:22.1628947Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-02T07:39:22.1636577Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/security-bundle/security-bundle/.git.path
+2026-12-02T07:39:22.1663729Z /home/runner/work/_temp/git-credentials-a0fcdd8c-268e-44bb-bb85-84a13b688b4e.config
+2026-12-02T07:39:22.1675950Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/security-bundle/security-bundle/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-a0fcdd8c\-268e\-44bb\-bb85\-84a13b688b4e\.config
+2026-12-02T07:39:22.1715962Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/security-bundle/security-bundle/.git/worktrees/*.path
+2026-12-02T07:39:22.1749106Z /home/runner/work/_temp/git-credentials-a0fcdd8c-268e-44bb-bb85-84a13b688b4e.config
+2026-12-02T07:39:22.1759195Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/security-bundle/security-bundle/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-a0fcdd8c\-268e\-44bb\-bb85\-84a13b688b4e\.config
+2026-12-02T07:39:22.1802455Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-02T07:39:22.1830039Z /github/runner_temp/git-credentials-a0fcdd8c-268e-44bb-bb85-84a13b688b4e.config
+2026-12-02T07:39:22.1839851Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-a0fcdd8c\-268e\-44bb\-bb85\-84a13b688b4e\.config
+2026-12-02T07:39:22.1877176Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-02T07:39:22.1902973Z /github/runner_temp/git-credentials-a0fcdd8c-268e-44bb-bb85-84a13b688b4e.config
+2026-12-02T07:39:22.1911948Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-a0fcdd8c\-268e\-44bb\-bb85\-84a13b688b4e\.config
+2026-12-02T07:39:22.1953310Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-02T07:39:22.2246493Z Removing credentials config '/home/runner/work/_temp/git-credentials-a0fcdd8c-268e-44bb-bb85-84a13b688b4e.config'
+2026-12-02T07:39:22.2257099Z ##[endgroup]
+2026-12-02T07:39:22.2415427Z ##[group]Run git config --local user.email "149080493+heraldbot[bot]@users.noreply.github.com"
+2026-12-02T07:39:22.2416442Z [36;1mgit config --local user.email "149080493+heraldbot[bot]@users.noreply.github.com"[0m
+2026-12-02T07:39:22.2417156Z [36;1mgit config --local user.name "HeraldBot[bot]"[0m
+2026-12-02T07:39:22.2457527Z shell: /usr/bin/bash -e {0}
+2026-12-02T07:39:22.2458036Z ##[endgroup]
+2026-12-02T07:39:22.2652912Z ##[group]Run # Strip giantswarm/ prefix and -app suffix
+2026-12-02T07:39:22.2653645Z [36;1m# Strip giantswarm/ prefix and -app suffix[0m
+2026-12-02T07:39:22.2654211Z [36;1m# e.g. giantswarm/kyverno-app -> kyverno[0m
+2026-12-02T07:39:22.2654837Z [36;1mapp_name=$(echo "${REPO}" | sed 's|giantswarm/||' | sed 's|-app$||')[0m
+2026-12-02T07:39:22.2655400Z [36;1m[0m
+2026-12-02T07:39:22.2655949Z [36;1m# Validate: only lowercase letters, digits, hyphens — no injection possible[0m
+2026-12-02T07:39:22.2656628Z [36;1mif ! [[ "${app_name}" =~ ^[a-z][a-z0-9-]*$ ]]; then[0m
+2026-12-02T07:39:22.2657292Z [36;1m  echo "Invalid app name '${app_name}': must match ^[a-z][a-z0-9-]*$"[0m
+2026-12-02T07:39:22.2657861Z [36;1m  exit 1[0m
+2026-12-02T07:39:22.2658231Z [36;1mfi[0m
+2026-12-02T07:39:22.2658591Z [36;1m[0m
+2026-12-02T07:39:22.2659069Z [36;1m# Convert hyphen-case to camelCase for values.yaml key lookup[0m
+2026-12-02T07:39:22.2659846Z [36;1mapp_key=$(echo "${app_name}" | sed -r 's/-([a-z])/\U\1/g' | sed 's/Pg$/PG/')[0m
+2026-12-02T07:39:22.2660440Z [36;1m[0m
+2026-12-02T07:39:22.2661246Z [36;1mecho "app_name=${app_name}" >> $GITHUB_OUTPUT[0m
+2026-12-02T07:39:22.2661824Z [36;1mecho "app_key=${app_key}" >> $GITHUB_OUTPUT[0m
+2026-12-02T07:39:22.2697015Z shell: /usr/bin/bash -e {0}
+2026-12-02T07:39:22.2697744Z env:
+2026-12-02T07:39:22.2698235Z   REPO: giantswarm/kyverno-crds
+2026-12-02T07:39:22.2698679Z ##[endgroup]
+2026-12-02T07:39:22.2868905Z ##[group]Run branch="automated-chart-updates"
+2026-12-02T07:39:22.2869554Z [36;1mbranch="automated-chart-updates"[0m
+2026-12-02T07:39:22.2870248Z [36;1m[0m
+2026-12-02T07:39:22.2870623Z [36;1mgit fetch origin[0m
+2026-12-02T07:39:22.2871337Z [36;1m[0m
+2026-12-02T07:39:22.2871933Z [36;1mif [ -z "$(git rev-parse --verify origin/${branch} 2>/dev/null)" ]; then[0m
+2026-12-02T07:39:22.2872609Z [36;1m  echo "No ${branch} branch found, nothing to do"[0m
+2026-12-02T07:39:22.2873158Z [36;1m  echo "skip=true" >> $GITHUB_OUTPUT[0m
+2026-12-02T07:39:22.2873630Z [36;1m  exit 0[0m
+2026-12-02T07:39:22.2873993Z [36;1mfi[0m
+2026-12-02T07:39:22.2874340Z [36;1m[0m
+2026-12-02T07:39:22.2874704Z [36;1mgit checkout "${branch}"[0m
+2026-12-02T07:39:22.2875161Z [36;1mgit pull origin "${branch}"[0m
+2026-12-02T07:39:22.2875600Z [36;1m[0m
+2026-12-02T07:39:22.2876009Z [36;1mecho "branch=${branch}" >> $GITHUB_OUTPUT[0m
+2026-12-02T07:39:22.2876585Z [36;1mecho "skip=false" >> $GITHUB_OUTPUT[0m
+2026-12-02T07:39:22.2911586Z shell: /usr/bin/bash -e {0}
+2026-12-02T07:39:22.2912053Z ##[endgroup]
+2026-12-02T07:39:22.4083664Z Switched to a new branch 'automated-chart-updates'
+2026-12-02T07:39:22.4085288Z branch 'automated-chart-updates' set up to track 'origin/automated-chart-updates'.
+2026-12-02T07:39:22.5041462Z From https://github.com/giantswarm/security-bundle
+2026-12-02T07:39:22.5042768Z  * branch            automated-chart-updates -> FETCH_HEAD
+2026-12-02T07:39:22.5102764Z Already up to date.
+2026-12-02T07:39:22.5179721Z ##[group]Run values_file="helm/security-bundle/values.yaml"
+2026-12-02T07:39:22.5180435Z [36;1mvalues_file="helm/security-bundle/values.yaml"[0m
+2026-12-02T07:39:22.5181240Z [36;1m[0m
+2026-12-02T07:39:22.5181796Z [36;1m# Allowlist check: confirm app_key is a key that actually exists in values.yaml[0m
+2026-12-02T07:39:22.5182524Z [36;1mvalid_keys=$(yq e '.apps | keys | .[]' "${values_file}")[0m
+2026-12-02T07:39:22.5183157Z [36;1mif ! echo "${valid_keys}" | grep -qx "${APP_KEY}"; then[0m
+2026-12-02T07:39:22.5183798Z [36;1m  echo "App '${APP_NAME}' (key: '${APP_KEY}') not found in values.yaml"[0m
+2026-12-02T07:39:22.5184393Z [36;1m  exit 1[0m
+2026-12-02T07:39:22.5184766Z [36;1mfi[0m
+2026-12-02T07:39:22.5185132Z [36;1m[0m
+2026-12-02T07:39:22.5185605Z [36;1mgit show origin/main:"${values_file}" > /tmp/main_values.yaml[0m
+2026-12-02T07:39:22.5186293Z [36;1mbase_version=$(yq e ".apps.${APP_KEY}.version" /tmp/main_values.yaml)[0m
+2026-12-02T07:39:22.5187042Z [36;1mbase_catalog=$(yq e ".apps.${APP_KEY}.catalog" /tmp/main_values.yaml)[0m
+2026-12-02T07:39:22.5187600Z [36;1m[0m
+2026-12-02T07:39:22.5188087Z [36;1mif [ "${base_version}" == "null" ] || [ "${base_catalog}" == "null" ]; then[0m
+2026-12-02T07:39:22.5188827Z [36;1m  echo "App '${APP_NAME}' (key: '${APP_KEY}') not found on main, skipping values revert"[0m
+2026-12-02T07:39:22.5189491Z [36;1m  echo "reverted=false" >> $GITHUB_OUTPUT[0m
+2026-12-02T07:39:22.5189971Z [36;1m  exit 0[0m
+2026-12-02T07:39:22.5190341Z [36;1mfi[0m
+2026-12-02T07:39:22.5190836Z [36;1m[0m
+2026-12-02T07:39:22.5191427Z [36;1myq e ".apps.${APP_KEY}.version = \"${base_version}\" | .apps.${APP_KEY}.catalog = \"${base_catalog}\"" \[0m
+2026-12-02T07:39:22.5192130Z [36;1m  -i "${values_file}"[0m
+2026-12-02T07:39:22.5192550Z [36;1m[0m
+2026-12-02T07:39:22.5192945Z [36;1mecho "reverted=true" >> $GITHUB_OUTPUT[0m
+2026-12-02T07:39:22.5226308Z shell: /usr/bin/bash -e {0}
+2026-12-02T07:39:22.5226745Z env:
+2026-12-02T07:39:22.5227130Z   APP_KEY: kyvernoCrds
+2026-12-02T07:39:22.5227837Z   APP_NAME: kyverno-crds
+2026-12-02T07:39:22.5228423Z ##[endgroup]
+2026-12-02T07:39:23.1702451Z ##[group]Run git add helm/security-bundle/values.yaml
+2026-12-02T07:39:23.1703029Z [36;1mgit add helm/security-bundle/values.yaml[0m
+2026-12-02T07:39:23.1703477Z [36;1mif git diff-index --quiet HEAD; then[0m
+2026-12-02T07:39:23.1703888Z [36;1m  echo "No changes to commit"[0m
+2026-12-02T07:39:23.1704259Z [36;1melse[0m
+2026-12-02T07:39:23.1704642Z [36;1m  git commit -m "Revert ${APP_NAME} after upstream PR closed"[0m
+2026-12-02T07:39:23.1705104Z [36;1mfi[0m
+2026-12-02T07:39:23.1705673Z [36;1mgit remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${REPOSITORY}.git"[0m
+2026-12-02T07:39:23.1706563Z [36;1mgit push origin HEAD:"${BRANCH}"[0m
+2026-12-02T07:39:23.1740080Z shell: /usr/bin/bash -e {0}
+2026-12-02T07:39:23.1740457Z env:
+2026-12-02T07:39:23.1743387Z   GITHUB_TOKEN: ***
+2026-12-02T07:39:23.1743764Z   BRANCH: automated-chart-updates
+2026-12-02T07:39:23.1744162Z   REPOSITORY: giantswarm/security-bundle
+2026-12-02T07:39:23.1744615Z   APP_NAME: kyverno-crds
+2026-12-02T07:39:23.1744975Z ##[endgroup]
+2026-12-02T07:39:23.1904873Z [automated-chart-updates 8da3e23] Revert kyverno-crds after upstream PR closed
+2026-12-02T07:39:23.1905608Z  1 file changed, 2 insertions(+), 2 deletions(-)
+2026-12-02T07:39:24.2723401Z To https://github.com/giantswarm/security-bundle.git
+2026-12-02T07:39:24.2724307Z    ae1cd16..8da3e23  HEAD -> automated-chart-updates
+2026-12-02T07:39:24.2813771Z ##[group]Run pr_number=$(gh pr list --head "${BRANCH}" --base main --json number --jq '.[0].number' 2>/dev/null || echo "")
+2026-12-02T07:39:24.2814781Z [36;1mpr_number=$(gh pr list --head "${BRANCH}" --base main --json number --jq '.[0].number' 2>/dev/null || echo "")[0m
+2026-12-02T07:39:24.2815386Z [36;1m[0m
+2026-12-02T07:39:24.2815759Z [36;1mif [ -z "${pr_number}" ] || [ "${pr_number}" == "null" ]; then[0m
+2026-12-02T07:39:24.2816291Z [36;1m  echo "No open PR found for ${BRANCH}, skipping body update"[0m
+2026-12-02T07:39:24.2816735Z [36;1m  exit 0[0m
+2026-12-02T07:39:24.2817021Z [36;1mfi[0m
+2026-12-02T07:39:24.2817294Z [36;1m[0m
+2026-12-02T07:39:24.2817728Z [36;1mgh pr view "${pr_number}" --json body --jq '.body' > /tmp/existing_body.txt[0m
+2026-12-02T07:39:24.2818268Z [36;1m[0m
+2026-12-02T07:39:24.2818735Z [36;1m# Always load the script from main — this branch only updates PR bodies[0m
+2026-12-02T07:39:24.2819410Z [36;1mgit show origin/main:hack/update_pr_body.py > /tmp/update_pr_body.py[0m
+2026-12-02T07:39:24.2820049Z [36;1mpython3 /tmp/update_pr_body.py < /tmp/existing_body.txt > /tmp/pr_body.txt[0m
+2026-12-02T07:39:24.2820550Z [36;1m[0m
+2026-12-02T07:39:24.2821132Z [36;1mgh pr edit "${pr_number}" --body-file /tmp/pr_body.txt[0m
+2026-12-02T07:39:24.2855190Z shell: /usr/bin/bash -e {0}
+2026-12-02T07:39:24.2855551Z env:
+2026-12-02T07:39:24.2858123Z   GITHUB_TOKEN: ***
+2026-12-02T07:39:24.2858454Z   APP_NAME: kyverno-crds
+2026-12-02T07:39:24.2858807Z   BRANCH: automated-chart-updates
+2026-12-02T07:39:24.2859147Z   REMOVE: 1
+2026-12-02T07:39:24.2859432Z ##[endgroup]
+2026-12-02T07:39:27.8542303Z https://github.com/giantswarm/security-bundle/pull/852
+2026-12-02T07:39:27.8695430Z Post job cleanup.
+2026-12-02T07:39:27.9591917Z [command]/usr/bin/git version
+2026-12-02T07:39:27.9636323Z git version 2.56.1
+2026-12-02T07:39:27.9710435Z Temporarily overriding HOME='/home/runner/work/_temp/97060e4e-ab9a-46e3-88db-560b5d704549' before making global git config changes
+2026-12-02T07:39:27.9712313Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-02T07:39:27.9717422Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/security-bundle/security-bundle
+2026-12-02T07:39:27.9757588Z Removing SSH command configuration
+2026-12-02T07:39:27.9765132Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-02T07:39:27.9805197Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-02T07:39:28.0097722Z Removing HTTP extra header
+2026-12-02T07:39:28.0105324Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-02T07:39:28.0148414Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-02T07:39:28.0446893Z Removing includeIf entries pointing to credentials config files
+2026-12-02T07:39:28.0454244Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-02T07:39:28.0494012Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-02T07:39:28.1121736Z Post job cleanup.
+2026-12-02T07:39:28.5298159Z Token revoked
+2026-12-02T07:39:28.5795912Z Cleaning up orphan processes
