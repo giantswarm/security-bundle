@@ -10,6 +10,13 @@ on:
         required: true
         type: string
 
+# Same group as "Handle Chart Update": a close cancels that app's in-flight
+# update run, which would otherwise write the reverted version and the removed
+# PR body row back once its OCI tag lookup times out.
+concurrency:
+  group: update-chart-${{ github.event.client_payload.repo || inputs.repo }}
+  cancel-in-progress: true
+
 jobs:
   revert_chart:
     name: Revert chart reference

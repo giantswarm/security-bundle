@@ -205,9 +205,31 @@ jobs:
           echo "new_version=${new_version}" >> $GITHUB_OUTPUT
           echo "skip=false" >> $GITHUB_OUTPUT
 
+      - name: Check source PR is still open
+        id: source_pr_state
+        env:
+          GITHUB_TOKEN: ${{ steps.generate_token.outputs.token }}
+          SOURCE_PR_URL: ${{ steps.source_pr.outputs.url }}
+        run: |
+          # The version lookup above can wait up to 10 minutes. If the source PR
+          # was merged or closed meanwhile, "Handle Chart Update PR Closed" has
+          # already reverted the app and removed its row: writing now would bring
+          # both back from the stale checkout. No source PR found: keep going.
+          state="OPEN"
+          if [ -n "${SOURCE_PR_URL}" ]; then
+            state=$(gh pr view "${SOURCE_PR_URL}" --json state --jq '.state')
+          fi
+          echo "Source PR state: ${state:-unknown}"
+          if [ "${state}" == "OPEN" ]; then
+            echo "open=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Source PR is ${state}, skipping values and PR body update"
+            echo "open=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Update version and catalog in values.yaml
         id: update_values
-        if: steps.resolve_version.outputs.skip != 'true'
+        if: steps.resolve_version.outputs.skip != 'true' && steps.source_pr_state.outputs.open == 'true'
         env:
           APP_KEY: ${{ steps.app_info.outputs.app_key }}
           NEW_VERSION: ${{ steps.resolve_version.outputs.new_version }}
@@ -226,7 +248,7 @@ jobs:
             -i "${values_file}"
 
       - name: Commit and push changes
-        if: steps.resolve_version.outputs.skip != 'true'
+        if: steps.resolve_version.outputs.skip != 'true' && steps.source_pr_state.outputs.open == 'true'
         env:
           GITHUB_TOKEN: ${{ steps.generate_token.outputs.token }}
           BRANCH: ${{ steps.create_branch.outputs.branch }}
@@ -244,6 +266,7 @@ jobs:
           git push origin HEAD:"${BRANCH}"
 
       - name: Create or update PR
+        if: steps.source_pr_state.outputs.open == 'true'
         env:
           GITHUB_TOKEN: ${{ steps.generate_token.outputs.token }}
           APP_NAME: ${{ steps.app_info.outputs.app_name }}
