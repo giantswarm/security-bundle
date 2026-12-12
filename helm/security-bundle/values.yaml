@@ -203,7 +203,7 @@ apps:
     # namespace: security-bundle
     # used by renovate
     # repo: giantswarm/trivy-app
-    version: 0.18.3-rfa2e14a4t20261211065202h73696f5
+    version: 0.18.3-rfa2e14a4t20261212220446hc8494ef
   trivyOperator:
     appName: trivy-operator
     chartName: trivy-operator
