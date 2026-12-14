@@ -10,7 +10,7 @@ require (
 	github.com/fluxcd/helm-controller/api v1.7.3
 	github.com/giantswarm/apptest-framework/v5 v5.4.6
 	github.com/giantswarm/clustertest/v5 v5.6.8
-	github.com/onsi/ginkgo/v2 v2.36.0
+	github.com/onsi/ginkgo/v2 v2.37.0
 	github.com/onsi/gomega v1.45.0
 	k8s.io/api v0.37.4
 	k8s.io/apimachinery v0.37.4
