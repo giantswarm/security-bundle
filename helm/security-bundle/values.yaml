@@ -155,7 +155,7 @@ apps:
     createNamespace: true
     # used by renovate
     # repo: giantswarm/kyverno-policies
-    version: 0.29.1-rfa2e14a4t20261214225052hb82c1bb
+    version: 0.29.1-rfa2e14a4t20261215235033h8fe2a8a
   policyApiCrds:
     appName: policy-api-crds
     chartName: policy-api-crds
