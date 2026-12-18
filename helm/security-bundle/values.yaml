@@ -94,7 +94,7 @@ apps:
         timeout: 30m
     # used by renovate
     # repo: giantswarm/kubescape-app
-    version: 0.3.2-rfa2e14a4t20261218000024ha7e0d40
+    version: 0.3.2-rfa2e14a4t20261218000110hbb219d8
   kyverno:
     appName: kyverno
     chartName: kyverno
