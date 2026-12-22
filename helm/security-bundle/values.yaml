@@ -74,7 +74,7 @@ apps:
   kubescape:
     appName: kubescape
     chartName: kubescape
-    catalog: giantswarm-test
+    catalog: giantswarm
     dependsOn:
       cilium: true
       kyverno-crds: true
@@ -94,7 +94,7 @@ apps:
         timeout: 30m
     # used by renovate
     # repo: giantswarm/kubescape-app
-    version: 0.3.2-rfa2e14a4t20261221194919h1327ee7
+    version: 0.3.0
   kyverno:
     appName: kyverno
     chartName: kyverno
