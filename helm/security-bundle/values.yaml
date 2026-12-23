@@ -43,7 +43,7 @@ apps:
     dependsOn:
       kyverno-crds: true
     createNamespace: true
-    enabled: false
+    enabled: true
     # namespace: security-bundle
     # used by renovate
     # repo: giantswarm/exception-recommender
