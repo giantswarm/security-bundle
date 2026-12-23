@@ -52,6 +52,9 @@ apps:
     catalog: giantswarm
     dependsOn:
       kyverno-crds: true
+      # Write bridges only once the Policy API CRDs are up to date. An older PolicyException CRD
+      # drops their `match: Exact`.
+      policy-api-crds: true
     createNamespace: true
     enabled: true
     # namespace: security-bundle
