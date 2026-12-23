@@ -9,7 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Enable `policy-api-crds` (app) and update it to v1.0.0. It now installs the Policy API CRDs; `kyverno-policy-operator` no longer installs them (`crds.install` is no longer set to `true`).
+- Enable `policy-api-crds` (app) and update it to v1.1.0. It now installs the Policy API CRDs; `kyverno-policy-operator` no longer installs them (`crds.install` is no longer set to `true`).
+- Update `kyverno-policy-operator` (app) to v1.0.0.
+- Update `exception-recommender` (app) to v1.0.0.
 
 ## [2.7.0] - 2026-12-10
 
