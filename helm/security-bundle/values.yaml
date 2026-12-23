@@ -20,6 +20,16 @@ userConfig:
       values:
         kyverno-policies:
           validationFailureAction: Enforce
+  kyvernoPolicyOperator:
+    configMap:
+      values:
+        policyOperator:
+          # Also reconcile the migration bridges exception-recommender writes, into CEL
+          # PolicyExceptions only. Kyverno must allow PolicyExceptions in that namespace
+          # (kyverno-app `policyExceptions.allowedPolexNamespaces`).
+          destinationNamespace: policy-exceptions,policy-exceptions-migrated
+          celOnlyNamespaces:
+          - policy-exceptions-migrated
 
 apps:
   cloudnativePG:

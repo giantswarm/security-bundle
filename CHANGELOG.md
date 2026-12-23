@@ -11,7 +11,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Enable `policy-api-crds` (app) and update it to v1.1.0. It now installs the Policy API CRDs; `kyverno-policy-operator` no longer installs them (`crds.install` is no longer set to `true`).
 - Update `kyverno-policy-operator` (app) to v1.0.0.
-- Enable `exception-recommender` (app) and update it to v1.0.0. It bridges legacy `kyverno.io/v2` PolicyExceptions into `policy-exceptions-migrated`; the bridges have no effect until `kyverno-policy-operator` lists that namespace in `destinationNamespace` and `celOnlyNamespaces`.
+- Enable `exception-recommender` (app) and update it to v1.0.0. It bridges legacy `kyverno.io/v2` PolicyExceptions into `policy-exceptions-migrated`.
+- `kyverno-policy-operator` also reconciles `policy-exceptions-migrated`, into CEL PolicyExceptions only (`destinationNamespace`, `celOnlyNamespaces`), so the bridges apply to CEL policies. Kyverno must allow PolicyExceptions in that namespace.
 
 ## [2.7.0] - 2026-12-10
 
