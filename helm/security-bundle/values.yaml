@@ -20,11 +20,6 @@ userConfig:
       values:
         kyverno-policies:
           validationFailureAction: Enforce
-  kyvernoPolicyOperator:
-    configMap:
-      values:
-        crds:
-          install: true
 
 apps:
   cloudnativePG:
@@ -173,14 +168,16 @@ apps:
     appName: policy-api-crds
     chartName: policy-api-crds
     catalog: giantswarm
+    # kyverno-policy-operator runs first: its CRD adoption hook hands the CRDs it installed
+    # before to this release.
     dependsOn:
       kyverno-policy-operator: true
     createNamespace: true
-    enabled: false
+    enabled: true
     namespace: policy-system
     # used by renovate
     # repo: giantswarm/policy-api
-    version: 0.1.21
+    version: 1.0.0
 
   reportsServer:
     appName: reports-server
