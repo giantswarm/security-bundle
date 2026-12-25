@@ -25,8 +25,7 @@ userConfig:
       values:
         policyOperator:
           # Also reconcile the migration bridges exception-recommender writes, into CEL
-          # PolicyExceptions only. Kyverno must allow PolicyExceptions in that namespace
-          # (kyverno-app `policyExceptions.allowedPolexNamespaces`).
+          # PolicyExceptions only.
           destinationNamespace: policy-exceptions,policy-exceptions-migrated
           celOnlyNamespaces:
           - policy-exceptions-migrated
@@ -133,7 +132,7 @@ apps:
         timeout: 15m
     # used by renovate
     # repo: giantswarm/kyverno-app
-    version: 0.26.3
+    version: 0.26.4
 
   kyvernoCrds:
     appName: kyverno-crds
