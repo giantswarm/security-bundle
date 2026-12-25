@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Add an e2e scenario: exception-recommender bridges a legacy `kyverno.io/v2` PolicyException, and kyverno-policy-operator turns the bridge into a CEL PolicyException only.
+
 ### Changed
 
 - Enable `policy-api-crds` (app) and update it to v1.1.0. It now installs the Policy API CRDs; `kyverno-policy-operator` no longer installs them (`crds.install` is no longer set to `true`).
