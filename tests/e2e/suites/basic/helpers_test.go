@@ -104,6 +104,8 @@ func cleanupScenarioResources() {
 	gsException.SetNamespace(policyExceptionNamespace)
 	Expect(deleteIfExists(ctx, wc, gsException)).To(Succeed())
 
+	cleanupMigrationBridgeResources(ctx)
+
 	namespace := &corev1.Namespace{ObjectMeta: metav1.ObjectMeta{Name: scenarioNamespace}}
 	Expect(deleteIfExists(ctx, wc, namespace)).To(Succeed())
 }

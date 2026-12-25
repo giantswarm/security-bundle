@@ -130,6 +130,7 @@ func TestBasic(t *testing.T) {
 				registerKyvernoPolicyScenarios()
 				registerTrivyScenarios()
 				registerPolicyExceptionScenarios()
+				registerMigrationBridgeScenarios()
 			})
 		}).
 		Run(t, "Basic Test")
