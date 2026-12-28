@@ -56,7 +56,7 @@ apps:
     enabled: true
 
   policyApiCrds:
-    enabled: false
+    enabled: true
 
   reportsServer:
     enabled: false
