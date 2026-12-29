@@ -18,6 +18,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Enable `exception-recommender` (app) and update it to v1.0.0. It bridges legacy `kyverno.io/v2` PolicyExceptions into `policy-exceptions-migrated`, and now depends on `policy-api-crds`.
 - `kyverno-policy-operator` also reconciles `policy-exceptions-migrated`, into CEL PolicyExceptions only (`destinationNamespace`, `celOnlyNamespaces`), so the bridges apply to CEL policies.
 - Update `kyverno` (app) to v0.26.4. It allows PolicyExceptions in `policy-exceptions-migrated`.
+- Update `kubescape` (app) to v0.4.1.
+
 
 ## [2.7.0] - 2026-12-10
 
