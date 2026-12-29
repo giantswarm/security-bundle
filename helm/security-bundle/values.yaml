@@ -23,8 +23,12 @@ userConfig:
   kyvernoPolicyOperator:
     configMap:
       values:
-        crds:
-          install: true
+        policyOperator:
+          # Also reconcile the migration bridges exception-recommender writes, into CEL
+          # PolicyExceptions only.
+          destinationNamespace: policy-exceptions,policy-exceptions-migrated
+          celOnlyNamespaces:
+          - policy-exceptions-migrated
 
 apps:
   cloudnativePG:
@@ -47,12 +51,15 @@ apps:
     catalog: giantswarm
     dependsOn:
       kyverno-crds: true
+      # Write bridges only once the Policy API CRDs are up to date. An older PolicyException CRD
+      # drops their `match: Exact`.
+      policy-api-crds: true
     createNamespace: true
-    enabled: false
+    enabled: true
     # namespace: security-bundle
     # used by renovate
     # repo: giantswarm/exception-recommender
-    version: 0.3.0
+    version: 1.0.0
 
   falco:
     appName: falco
@@ -125,7 +132,7 @@ apps:
         timeout: 15m
     # used by renovate
     # repo: giantswarm/kyverno-app
-    version: 0.26.3
+    version: 0.26.4
 
   kyvernoCrds:
     appName: kyverno-crds
@@ -152,7 +159,7 @@ apps:
     # namespace: security-bundle
     # used by renovate
     # repo: giantswarm/kyverno-policy-operator
-    version: 0.2.3
+    version: 1.0.0
 
   # Kyverno policies for Kubernetes Pod Security Standards (PSS).
   # From: https://github.com/giantswarm/kyverno-policies/
@@ -173,14 +180,16 @@ apps:
     appName: policy-api-crds
     chartName: policy-api-crds
     catalog: giantswarm
+    # kyverno-policy-operator runs first: its CRD adoption hook hands the CRDs it installed
+    # before to this release.
     dependsOn:
       kyverno-policy-operator: true
     createNamespace: true
-    enabled: false
+    enabled: true
     namespace: policy-system
     # used by renovate
     # repo: giantswarm/policy-api
-    version: 0.1.21
+    version: 1.1.0
 
   reportsServer:
     appName: reports-server
